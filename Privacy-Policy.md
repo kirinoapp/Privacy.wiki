@@ -6,3 +6,6 @@ Your content is saved on Apple's Server(if iCloud is enabled for the application
 CloudKit database service and iCloud Drive file storage service provided by Apple, Inc.
 
 If you send customer support emails to us, you reveal your email address to the developer. 
+
+
+Last updated: April 25, 2018
